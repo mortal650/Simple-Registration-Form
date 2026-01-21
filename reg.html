@@ -1,0 +1,80 @@
+<html>
+<head>
+    <title>Student Reg Form</title>
+<style>
+body{
+	background-color:cyan;
+}
+table{
+	background-color:lightpink;
+}
+</style>
+
+</head>
+<body>
+
+    <h2>DevOps Lab</h2>
+    <h3>Student Registration Form</h3>
+
+    <form>
+        <table border="1" cellpadding="8" cellspacing="0">
+            
+            <tr>
+                <td><label>Student Name</label></td>
+                <td><input type="text" name="name"></td>
+            </tr>
+
+            <tr>
+                <td><label>Roll Number</label></td>
+                <td><input type="text" name="roll"></td>
+            </tr>
+
+            <tr>
+                <td><label>Email</label></td>
+                <td><input type="email" name="email"></td>
+            </tr>
+
+            <tr>
+                <td><label>Gender</label></td>
+                <td>
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                </td>
+            </tr>
+
+            <tr>
+                <td><label>Date of Birth</label></td>
+                <td><input type="date" name="dob"></td>
+            </tr>
+
+            <tr>
+                <td><label>Course</label></td>
+                <td>
+                    <select name="course">
+                        <option>Select Course</option>
+                        <option>B.Tech</option>
+                        <option>B.E</option>
+                        <option>B.Sc</option>
+                        <option>B.Com</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label>Address</label></td>
+                <td><textarea rows="4" cols="30"></textarea></td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Clear">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>
+
